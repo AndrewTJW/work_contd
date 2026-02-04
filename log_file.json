@@ -1,0 +1,66 @@
+[
+  {
+    "ts": "2026-02-03 13:33:53",
+    "nodeid": "test_case/test_click_listbox.py::test_open_settings",
+    "outcome": "failed",
+    "duration": 0.26090249995468184,
+    "error": {
+      "type": "KeyError",
+      "message": "'Selector key not found: ROOT.MenuItem.SettingsX'"
+    },
+    "exception_chain": [
+      {
+        "type": "KeyError",
+        "message": "'Selector key not found: ROOT.MenuItem.SettingsX'"
+      }
+    ],
+    "primary": null,
+    "filepath": "test_case/test_click_listbox.py",
+    "failed_key": "ROOT.MenuItem.SettingsX"
+  },
+  {
+    "ts": "2026-02-03 13:33:59",
+    "nodeid": "test_case/test_click_settings_cancel_btn.py::test_open_settings",
+    "outcome": "failed",
+    "duration": 5.968746699974872,
+    "error": {
+      "type": "KeyError",
+      "message": "'Selector key not found: ROOT.Button.CancelButtonX'"
+    },
+    "exception_chain": [
+      {
+        "type": "KeyError",
+        "message": "'Selector key not found: ROOT.Button.CancelButtonX'"
+      }
+    ],
+    "primary": null,
+    "filepath": "test_case/test_click_settings_cancel_btn.py",
+    "failed_key": "ROOT.Button.CancelButtonX"
+  },
+  {
+    "ts": "2026-02-03 13:34:05",
+    "nodeid": "test_case/test_click_settings_ok_btn.py::test_open_settings",
+    "outcome": "failed",
+    "duration": 5.241707299952395,
+    "error": {
+      "type": "pywinauto.findwindows.ElementNotFoundError",
+      "message": "Element not found for key=ROOT.MenuItem.Automotive_Channel_Test_Settings. primary={'title': 'Automotive Channel Test Settings', 'control_type': 'MenuItem'}"
+    },
+    "exception_chain": [
+      {
+        "type": "pywinauto.timings.TimeoutError",
+        "message": "timed out"
+      },
+      {
+        "type": "pywinauto.findwindows.ElementNotFoundError",
+        "message": "Element not found for key=ROOT.MenuItem.Automotive_Channel_Test_Settings. primary={'title': 'Automotive Channel Test Settings', 'control_type': 'MenuItem'}"
+      }
+    ],
+    "primary": {
+      "title": "Automotive Channel Test Settings",
+      "control_type": "MenuItem"
+    },
+    "filepath": "test_case/test_click_settings_ok_btn.py",
+    "failed_key": "ROOT.MenuItem.Automotive_Channel_Test_Settings"
+  }
+]
